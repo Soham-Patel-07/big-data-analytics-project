@@ -25,6 +25,7 @@ The project analyzes real-world web server logs to extract valuable insights abo
 - **Group_ID_26.html** - Complete Jupyter notebook with all analysis code
 - **PROJECT_DOCUMENTATION.md** - Technical documentation
 - **README.md** - Project overview
+- **LICENSE** - MIT License
 - **COMBINED_WORK_SUMMARY.md** - Group work summary
 
 ## Key Features
